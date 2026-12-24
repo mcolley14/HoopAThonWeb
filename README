@@ -16,4 +16,4 @@ community fundraiser in Prince George.
 - Corporate sponsorship tiers with contact info
 
 Form signups are stored in a Google Sheet through a Google Apps Script web app.
-Setup: `apps-script/README.md`. The old Supabase schema in `supabase/` is no longer used.
+Setup: `apps-script/README.md`.
